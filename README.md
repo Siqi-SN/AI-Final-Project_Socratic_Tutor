@@ -2,6 +2,8 @@
 
 **Balancing Computational Efficiency and Pedagogical Performance: A Comparative Study of Fine-Tuning Methods for Socratic AI Tutors**
 
+🎥 **Project Presentation:** [Watch the presentation video here](https://drive.google.com/file/d/1E61FlIpr7y_niW_1BVbrvPtM2U5kATyR/view?usp=sharing)
+
 ## Overview
 
 Large language models (LLMs) offer opportunities for providing immediate and personalized feedback to students. However, their tendency to provide direct answers may encourage over-reliance on AI and contribute to metacognitive laziness.
