@@ -4,6 +4,23 @@
 
 🎥 **Project Presentation:** [Watch the presentation video here](https://drive.google.com/file/d/1E61FlIpr7y_niW_1BVbrvPtM2U5kATyR/view?usp=sharing)
 
+## Setup and execution instructions 
+
+The code for this project can be found in the file AI_Final_Project_Socratic_Tutor.ipynb. 
+**Setup:** 
+Open the notebook in Google Colab and choose Runtime → Change runtime type → T4 GPU.
+Make sure your Google Drive has some free space. Checkpoints, results files and grading sheets are saved there, and the notebook will ask you to authorize Drive access.
+In the config cell, check METHODS, N_TRAIN_SOCRA (10,000 rows), and RERUN. Keep RERUN = False so finished work is skipped instead of retrained.
+
+**Execution:** 
+Run the cells from top to bottom. The learning-rate sweep cell saves its progress to Drive. 
+Set the final learning rates in the LR.update({...}) cell. The values used were LoRA 2e-3, QLoRA 2e-3 and full fine-tuning 1e-4.
+Training took about 74 to 110 minutes per method on a T4. Each method is saved when it finishes and skipped on rerun.
+For grading, run the cell that builds the grading sheets and give one sheet to each rater. Each rater scores every row from 0 to 2 on the five dimensions. Save the two files as graded_rater_1.csv and graded_rater_2.csv in the grading folder on Drive, then run the scoring cell.
+
+**If Colab restarts:** rerun the cells above the one you need, since variables are lost. This doesn't retrain anything because finished results are loaded from Drive. Don't rerun the training cell just to refresh the display.
+
+# Project Narrative
 ## Overview
 
 Large language models (LLMs) offer opportunities for providing immediate and personalized feedback to students. However, their tendency to provide direct answers may encourage over-reliance on AI and contribute to metacognitive laziness.
@@ -177,3 +194,13 @@ These string-matching measures are approximate indicators of tutoring behavior r
 - Hu et al. (2022). [LoRA: Low-Rank Adaptation of Large Language Models](https://openreview.net/forum?id=nZeVKeeFYf9). ICLR.
 - Liu et al. (2024). SocraticLM: Exploring Socratic personalized teaching with large language models. *Advances in Neural Information Processing Systems, 37*, 85693–85721.
 - Maurya et al. (2025). [Unifying AI Tutor Evaluation: An Evaluation Taxonomy for Pedagogical Ability Assessment of LLM-Powered AI Tutors](https://doi.org/10.18653/v1/2025.naacl-long.57). NAACL.
+
+## Licenses
+**SmolLM2-360M-Instruct** by Loubna Ben Allal, Anton Lozhkov, Elie Bakouch, Gabriel Martín Blázquez, Guilherme Penedo, Lewis Tunstall, Andrés Marafioti, Hynek Kydlíček, Agustín Piqueres Lajarín, Vaibhav Srivastav, Joshua Lochner, Caleb Fahlgren, Xuan-Son Nguyen, Clémentine Fourrier, Ben Burtenshaw, Hugo Larcher, Haojun Zhao, Cyril Zakka, Mathieu Morlon, Colin Raffel, Leandro von Werra, Thomas Wolf, sourced from [https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct], licensed under Apache 2.0 and modified by fine-tuning.
+**SocraTeach** by Jiayu Liu1, Zhenya Huang, Tong Xiao, Jing Sha, Jinze Wu, Qi Liu, Shijin Wang, & Enhong Chen, sourced from [https://huggingface.co/ulises-c], licensed under CC BY-NC 4.0.
+
+
+## Member Contributions
+
+Siqi Shen — Ideation, Database Identification, Initial code draft, Code edits, writing: purpose and method, writing: editing, Github: compilation and project narrative
+Kathryn Sam — Ideation, Code edits, Writing: results, discussion, and limitations, Writing: editing, Github: edits
