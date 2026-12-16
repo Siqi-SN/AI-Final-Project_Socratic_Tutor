@@ -66,6 +66,8 @@ Rules:
 
 ### Fine-Tuning Methods
 
+This project examines two PEFT methods that were introduced in the course DS 5690-01 Gen AI Models in Theory and Practice: LoRA and QLoRA.
+
 | Method | Approach |
 | --- | --- |
 | Full Fine-Tuning | Updates all parameters of the pre-trained model. |
@@ -152,10 +154,11 @@ These string-matching measures are approximate indicators of tutoring behavior r
 
 ## Key Takeaways
 
-- PEFT offers substantial computational and storage savings when adapting small language models for Socratic tutoring.
+- PEFT offers substantial computational and storage savings when adapting small language models for Socratic tutoring, but increases training time. This is a consequence of the architectural features introduced in the DS-5690 course.
 - QLoRA achieved the greatest memory savings and the highest observed pedagogical ratings in this experiment.
 - All three methods demonstrated the ability to ask questions while avoiding direct answers, although mathematical reasoning and the quality of guidance remain areas for improvement.
 - More extensive evaluation is needed before drawing definitive conclusions about pedagogical effectiveness or deploying these models in educational settings.
+ 
 
 ## Limitations and Future Directions
 
